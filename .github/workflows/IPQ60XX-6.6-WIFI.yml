@@ -103,7 +103,6 @@ jobs:
         git config --global user.name "OpenWrt Builder"
         git config --global user.email "buster-openwrt@ovvo.uk"
         cd $OPENWRT_PATH/feeds/luci
-        wget https://raw.githubusercontent.com/openwrt-ipq60xx/patches/main/feeds/luci/0001-show-soc-status-on-luci.patch || true
         git am "$GITHUB_WORKSPACE/patchs/0001-show-soc-status-on-luci.patch"
   
     - name: Fix 256MB q6_region Memory
